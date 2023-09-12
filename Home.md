@@ -1,11 +1,11 @@
 #My_SQL-practice Course
 
-## MySQL Tutorial
-_[MySQL HOME](https://www.w3schools.com/mysql/default.asp)_* 
+## MySQL Tutorial:
 * [MySQL Intro](https://www.w3schools.com/mysql/mysql_intro.asp)
 * [MySQL RDBMS](https://www.w3schools.com/mysql/mysql_rdbms.asp)
 
-* MySQL SQL
+ MySQL SQL
+
 * [MySQL SQL](https://www.w3schools.com/mysql/mysql_sql.asp)
 * [MySQL SELECT](https://www.w3schools.com/mysql/mysql_select.asp)
 * [MySQL WHERE](https://www.w3schools.com/mysql/mysql_where.asp)
