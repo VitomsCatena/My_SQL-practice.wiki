@@ -1,4 +1,4 @@
-# #Welcome to the My_SQL-practice wiki!
+#My_SQL-practice Course
 
 ## MySQL Tutorial
 _[MySQL HOME](https://www.w3schools.com/mysql/default.asp)_* 
